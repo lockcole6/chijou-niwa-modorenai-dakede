@@ -1,0 +1,95 @@
+{
+  "title": "地上には戻れないだけで",
+  "episode": "第1話 どちらまで？",
+  "encoding": {
+    "format": "WebP",
+    "grayscale": true,
+    "quality": 90,
+    "resized": false
+  },
+  "originalBytes": 19221727,
+  "totalBytes": 2095830,
+  "savedPercent": 89.1,
+  "pages": [
+    {
+      "page": 1,
+      "file": "images/page-001.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 247174,
+      "originalBytes": 2414426,
+      "sha256": "e76ce653490fdc11868e8914c4d4f6f223f6c9a6f06bd139ff9763ac576126a2",
+      "meanAbsoluteLumaError": 1.085
+    },
+    {
+      "page": 2,
+      "file": "images/page-002.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 241836,
+      "originalBytes": 2286205,
+      "sha256": "2f8e98e6d35b9d112efd5b387a930210f804bfab0a0bb58ef8991adbcb6d5f24",
+      "meanAbsoluteLumaError": 1.053
+    },
+    {
+      "page": 3,
+      "file": "images/page-003.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 301160,
+      "originalBytes": 2530476,
+      "sha256": "9fbc078badebf5cbe69e86698a77d9aae63d8c827a6544b9dde545cf76d1f96d",
+      "meanAbsoluteLumaError": 1.074
+    },
+    {
+      "page": 4,
+      "file": "images/page-004.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 284074,
+      "originalBytes": 2551382,
+      "sha256": "5282a74cfb21563af94af5c4b779b86dcc2a96497198e067a17881ccc7c4df1c",
+      "meanAbsoluteLumaError": 1.163
+    },
+    {
+      "page": 5,
+      "file": "images/page-005.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 238246,
+      "originalBytes": 2345306,
+      "sha256": "4d938d1d98cb6aa9e96c80a8fdf99729dba5f27e44a6ebc081dff78ea544dd05",
+      "meanAbsoluteLumaError": 1.048
+    },
+    {
+      "page": 6,
+      "file": "images/page-006.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 226470,
+      "originalBytes": 2325211,
+      "sha256": "defa2d4602d20f6a9ed2f213d330f29b4b48e8e023350be977884d58f106b02b",
+      "meanAbsoluteLumaError": 1.156
+    },
+    {
+      "page": 7,
+      "file": "images/page-007.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 219974,
+      "originalBytes": 2288616,
+      "sha256": "240d0b2a15c18e4529af13a9053a9a9bae41a1086f73fbe21322368bdf294e21",
+      "meanAbsoluteLumaError": 1.131
+    },
+    {
+      "page": 8,
+      "file": "images/page-008.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 336896,
+      "originalBytes": 2480105,
+      "sha256": "99a7a4b55761d73f241f27c92047fc172b2b4744cc1a04fe1417ffb45383098d",
+      "meanAbsoluteLumaError": 1.279
+    }
+  ]
+}
