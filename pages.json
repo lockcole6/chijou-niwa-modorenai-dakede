@@ -7,9 +7,9 @@
     "quality": 90,
     "resized": false
   },
-  "originalBytes": 19221727,
-  "totalBytes": 2095830,
-  "savedPercent": 89.1,
+  "originalBytes": 18273775,
+  "totalBytes": 2067504,
+  "savedPercent": 88.7,
   "pages": [
     {
       "page": 1,
@@ -26,10 +26,10 @@
       "file": "images/page-002.webp",
       "width": 1024,
       "height": 1536,
-      "bytes": 241836,
-      "originalBytes": 2286205,
-      "sha256": "2f8e98e6d35b9d112efd5b387a930210f804bfab0a0bb58ef8991adbcb6d5f24",
-      "meanAbsoluteLumaError": 1.053
+      "bytes": 233200,
+      "originalBytes": 1974559,
+      "sha256": "f8fe60f4da5149b2ea035a4e4e9cfd9c6a89389ec5cada3c52382365ed848ed2",
+      "meanAbsoluteLumaError": 1.038
     },
     {
       "page": 3,
@@ -56,10 +56,10 @@
       "file": "images/page-005.webp",
       "width": 1024,
       "height": 1536,
-      "bytes": 238246,
-      "originalBytes": 2345306,
-      "sha256": "4d938d1d98cb6aa9e96c80a8fdf99729dba5f27e44a6ebc081dff78ea544dd05",
-      "meanAbsoluteLumaError": 1.048
+      "bytes": 222368,
+      "originalBytes": 1995473,
+      "sha256": "fd1f200b74ab5f517c9a0442a74873965b4f3423bed7dbd8841d7952c1895ec1",
+      "meanAbsoluteLumaError": 1.039
     },
     {
       "page": 6,
@@ -76,20 +76,20 @@
       "file": "images/page-007.webp",
       "width": 1024,
       "height": 1536,
-      "bytes": 219974,
-      "originalBytes": 2288616,
-      "sha256": "240d0b2a15c18e4529af13a9053a9a9bae41a1086f73fbe21322368bdf294e21",
-      "meanAbsoluteLumaError": 1.131
+      "bytes": 213512,
+      "originalBytes": 1993534,
+      "sha256": "b7065b43c4906e30f653c12a799183efcf55aa9d36938a23a130733abf57a947",
+      "meanAbsoluteLumaError": 1.114
     },
     {
       "page": 8,
       "file": "images/page-008.webp",
       "width": 1024,
       "height": 1536,
-      "bytes": 336896,
-      "originalBytes": 2480105,
-      "sha256": "99a7a4b55761d73f241f27c92047fc172b2b4744cc1a04fe1417ffb45383098d",
-      "meanAbsoluteLumaError": 1.279
+      "bytes": 339546,
+      "originalBytes": 2488714,
+      "sha256": "d326d17b2d84a939b5ba14084204ecc252c40bb8f4dd49ffbb08aaceb87e532b",
+      "meanAbsoluteLumaError": 1.284
     }
   ]
 }
