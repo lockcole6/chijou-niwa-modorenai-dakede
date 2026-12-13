@@ -7,8 +7,8 @@
     "quality": 90,
     "resized": false
   },
-  "originalBytes": 18273775,
-  "totalBytes": 2067504,
+  "originalBytes": 18280519,
+  "totalBytes": 2066302,
   "savedPercent": 88.7,
   "pages": [
     {
@@ -86,10 +86,10 @@
       "file": "images/page-008.webp",
       "width": 1024,
       "height": 1536,
-      "bytes": 339546,
-      "originalBytes": 2488714,
-      "sha256": "d326d17b2d84a939b5ba14084204ecc252c40bb8f4dd49ffbb08aaceb87e532b",
-      "meanAbsoluteLumaError": 1.284
+      "bytes": 338344,
+      "originalBytes": 2495458,
+      "sha256": "69e4af276c0e8da48bd5e53c698de5be6ca1aa7435fbffe8b9db8f355f297cdc",
+      "meanAbsoluteLumaError": 1.294
     }
   ]
 }
